@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.aerostudio.bettercalc",
+    "restype": "quick_app",
+    "name": "更好的计算机",
+    "description": "专为小米手环 9 Pro / 10 Pro 打磨的五合一腕上计算器，集标准、科学、换算、进制与折扣 AA 工具于一身",
+    "preview": [
+      "media/preview_1_standard.webp",
+      "media/preview_2_sci_conv.webp",
+      "media/preview_3_prog_tools.webp"
+    ],
+    "icon": "media/icon_1x1.webp",
+    "cover": "media/cover_3x2.webp",
+    "author": [
+      {
+        "name": "infatuation326",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "关于我",
+      "url": "https://aero-studio-a7i.pages.dev/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.aerostudio.bettercalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.aerostudio.bettercalc.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
